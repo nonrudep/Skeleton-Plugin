@@ -1,0 +1,10 @@
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.csproj.AssemblyReference.cache
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.AssemblyInfoInputs.cache
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.AssemblyInfo.cs
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.csproj.CoreCompileInputs.cache
+C:\Users\Alex\плагины\скелет\Skeleton\bin\Debug\netstandard2.1\Skeleton.deps.json
+C:\Users\Alex\плагины\скелет\Skeleton\bin\Debug\netstandard2.1\Skeleton.dll
+C:\Users\Alex\плагины\скелет\Skeleton\bin\Debug\netstandard2.1\Skeleton.pdb
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.dll
+C:\Users\Alex\плагины\скелет\Skeleton\obj\Debug\netstandard2.1\Skeleton.pdb
